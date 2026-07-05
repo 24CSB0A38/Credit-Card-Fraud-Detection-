@@ -1,6 +1,6 @@
 # Credit Card Fraud Detection
 
-A clean, production-oriented, and resume-ready machine learning project designed to identify fraudulent credit card transactions using supervised learning techniques. This project implements standard data preprocessing, exploratory data analysis (EDA), feature engineering, and model training/evaluation using both **Logistic Regression** and **Random Forest Classifiers**.
+A clean, production-oriented, machine learning project designed to identify fraudulent credit card transactions using supervised learning techniques. This project implements standard data preprocessing, exploratory data analysis (EDA), feature engineering, and model training/evaluation using both **Logistic Regression** and **Random Forest Classifiers**.
 
 ## Project Objectives
 
